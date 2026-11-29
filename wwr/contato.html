@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+      content="Criação da Página para rafting, praticando minhas habilidades.">
+    <meta name="author" content="Ricardo Ferreira">
+    <link rel="stylesheet" href="estilos/contato.css">
+    <title>Sobre Nós - Rio Abaixo Rafting </title>
+</head>
+
+<body>
+    <header>
+        <img src="imagens/logo.png" alt="logo da empresa rafting">
+        <nav class="cabeçalho">
+            <a href="index.html">Página Inicial</a>
+            <a href="sobre.html">Sobre Nós</a>
+            <a href="passeios.html">Passeios</a>
+            <a href="contato.html">Fale Conosco</a>
+        </nav>
+    </header>
+    <main>
+        <div class="companhia">
+            <h1 class="titulo-companhia">Companhia de Rafting em Corredeiras</h1>
+            <address>
+                <p>123 Rua Principal do Rio</p>
+                <p>Foz do Iguaçu, Paraná</p>
+                <p><a href="tel:+55 45 99999-9999">+55 45 99999-9999</a></p>
+                <p><a href="info@correiras.com">info@correiras.com</a></p>
+            </address>
+        </div>
+        <div class="maps-form">
+            <section class="maps">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d24603.787075337426!2d-46.641021460890116!3d-23.554977723713918!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-BR!2sbr!4v1795817848557!5m2!1spt-BR!2sbr"
+                  width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </section>
+            <form class="form-contato" action="">
+                <fieldset>
+                    <label for="nome">Nome:</label>
+                    <input type="text" nome="nome" id="nome">
+
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" id="email">
+
+                    <label>Propósito da Mensagem</label>
+                    <div class="opcoes-proposito">
+                        <label>
+                            <input type="radio" name="proposito" value="1" checked>
+                            Dúvida Geral
+                        </label>
+
+                        <label>
+                            <input type="radio" name="proposito" value="2">
+                            Pergunta sobre Reserva
+                        </label>
+
+                        <label>
+                            <input type="radio" name="proposito" value="3">
+                            Sugestão
+                        </label>
+                    </div>
+
+                    <label for="mensagem" class="label-mensagem">Mensagem</label>
+                    <textarea name="mensagem" id="mensagem"></textarea>
+                    <div class="newsletter">
+                        <input type="checkbox" name="newsletter" id="newsletter">
+                        <label for="newsletter">Por favor, me inscreva na newsletter mensal</label>
+                    </div>
+                    <button type="submit">Entrar em Contato!</button>
+                </fieldset>
+            </form>
+        </div>
+        <section>
+            <h2>Estamos Aqui para Serví-lo</h2>
+            <div class="galeria-aventuras">
+                <figure>
+                    <img
+                      src="https://img.icons8.com/?size=100&id=6gqgQGCFclxL&format=png&color=000000"
+                      alt="">
+                    <figcaption>Perfil do Funcionário</figcaption>
+                </figure>
+                <figure>
+                    <img
+                      src="https://img.icons8.com/?size=100&id=6gqgQGCFclxL&format=png&color=000000"
+                      alt="">
+                    <figcaption> Perfil do Funcionário</figcaption>
+                </figure>
+                <figure>
+                    <img
+                      src="https://img.icons8.com/?size=100&id=6gqgQGCFclxL&format=png&color=000000"
+                      alt="">
+                    <figcaption>Perfil do Funcionário</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Empresa Rafting | Ricardo Ferreira</p>
+        <nav class="socialmedia">
+            <a href="https://www.facebook.com/ricardo.ferreira.3192479/" target="_blank">
+                <img src="imagens/icone-facebook.png" alt="icone facebook">
+            </a>
+            <a href="https://www.instagram.com/ricardoferreira.lds/" target="_blank">
+                <img src="imagens/icone-instagram.png" alt="icone instagram">
+            </a>
+            <a href="https://www.linkedin.com/in/ricardo-ferreira-075492232/" target="_blank">
+                <img src="imagens/icone-linkedin.png" alt="icone Linkedin">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
