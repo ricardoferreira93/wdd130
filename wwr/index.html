@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+      content="Criação da Página Inicial para rafting, praticando minhas habilidades.">
+    <meta name="author" content="Ricardo Ferreira">
+    <link rel="stylesheet" href="estilos/rafting.css">
+    <title>Página Inicial - Rio Abaixo Rafting </title>
+</head>
+
+<body class="pagina-inicial">
+    <header class="navegação">
+        <img src="imagens/logo.png" alt="logo da empresa rafting">
+        <nav class="cabeçalho">
+            <a href="index.html">Página Inicial</a>
+            <a href="sobre.html">Sobre Nós</a>
+            <a href="passeios.html">Passeios</a>
+            <a href="contato.html">Fale Conosco</a>
+        </nav>
+    </header>
+    <main class="conteiner-principal">
+        <div class="conteudo">
+            <img src="https://images.pexels.com/photos/17378108/pexels-photo-17378108.jpeg"
+              alt="imagen fundo de rafting">
+            <div class="texto-sobre-imagem">
+                <h1>Experimente essa aventura conosco!</h1>
+                <a href="passeios.html" class="botao-passeios">Conheça nossos passeios</a>
+            </div>
+        </div>
+    </main>
+    <section class="formulario">
+        <div class="formulario-info">
+            <img src="https://img.icons8.com/?size=100&id=AXFSis4mEOih&format=png&color=000000"
+              alt="Ícone de e-mail">
+        </div>
+        <div class="formulario-texto">
+            <h2>Assine nossa newsletter</h2>
+            <p>Receba novidades, promoções e dicas de rafting!</p>
+        </div>
+
+        <form class="contato-pagina-inicial" method="post">
+            <fieldset>
+                <label for="nome">Nome:</label>
+                <input type="text" name="nome" id="nome" required>
+
+                <label for="email">Email:</label>
+                <input type="email" class="box-email" name="email" id="email" required>
+                <button type="submit">Entrar em Contato!</button>
+            </fieldset>
+        </form>
+    </section>
+    <section class="secao-passeios">
+        <div class="galeria-passeios">
+            <article class="card-passeio">
+                <img src="https://images.pexels.com/photos/2828471/pexels-photo-2828471.jpeg"
+                  alt="Vale com rio e montanhas ao redor">
+                <h3>Natureza de tirar o fôlego</h3>
+                <p>Explore cenários incríveis, com paisagens deslumbrantes e muita adrenalina.</p>
+            </article>
+
+            <article class="card-passeio">
+                <img src="https://images.pexels.com/photos/11183447/pexels-photo-11183447.jpeg"
+                  alt="Grupo fazendo rafting em bote inflável">
+                <h3>Passeios para todos os níveis</h3>
+                <p>Desde iniciantes até aventureiros experientes, temos o passeio ideal para você e
+                    sua família.
+                </p>
+            </article>
+
+            <aside class="contato-passeios">
+                <img src="https://img.icons8.com/?size=100&id=XudVSxIvRcfG&format=png&color=000000"
+                  alt="Ícone de remador em bote">
+                <h3>Confira nossos passeios!</h3>
+                <a href="passeios.html" class="botao-passeios2">Ir para Passeios →</a>
+            </aside>
+        </div>
+    </section>
+    <footer>
+        <p>© 2026 Empresa Rafting | Ricardo Ferreira</p>
+        <nav class="socialmedia redes-sociais">
+            <a href="https://www.facebook.com/ricardo.ferreira.3192479/" target="_blank">
+                <img src="imagens/icone-facebook.png" alt="icone facebook">
+            </a>
+            <a href="https://www.instagram.com/ricardoferreira.lds/" target="_blank">
+                <img src="imagens/icone-instagram.png" alt="icone instagram">
+            </a>
+            <a href="https://www.linkedin.com/in/ricardo-ferreira-075492232/" target="_blank">
+                <img src="imagens/icone-linkedin.png" alt="icone Linkedin">
+            </a>
+        </nav>
+    </footer>
+</body>
