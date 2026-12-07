@@ -242,7 +242,8 @@ footer .socialmedia img {
     padding: 8px;
 }
 
-.pagina-contato {
+.pagina-contato,
+.pagina-inicial {
     font-family: var(--fonte-body);
     color: var(--cor-destaque1);
 }
@@ -401,4 +402,333 @@ footer .socialmedia img {
     border-radius: 4px;
     font-size: 16px;
     cursor: pointer;
+}
+
+/* PAGINA INICIAL */
+
+.pagina-inicial nav {
+    padding: 8px;
+    margin: 16px;
+}
+
+.pagina-inicial h1 {
+    top: 20px;
+    width: 100%;
+    text-align: center;
+    color: #000000;
+
+}
+
+.conteudo {
+    position: relative;
+    /* Serve de referência para o texto absoluto */
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+}
+
+.conteudo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Faz a <img> cobrir a área igual ao background-size: cover */
+    display: block;
+}
+
+.texto-sobre-imagem {
+    position: absolute;
+    inset: 0;
+    /* Equivale a top: 0; right: 0; bottom: 0; left: 0; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 50px;
+
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.texto-sobre-imagem h1 {
+    margin: 0 0 20px 0;
+    text-align: left;
+    color: #ffffff;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+.botao-passeios {
+    color: #0c0b0b;
+    padding: 10px;
+    background-color: #dfee0c;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.formulario,
+.secao-passeios {
+    width: 840px;
+    margin: 0 auto;
+}
+
+.card-passeio img {
+    display: block;
+    width: 200px;
+    border-radius: 5px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.secao-passeios {
+    padding: 24px;
+    background-color: #a8a7a7;
+}
+
+.secao-passeios h3,
+.secao-passeios p {
+    color: #000;
+}
+
+.galeria-passeios {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+    align-items: start;
+
+}
+
+.contato-passeios {
+    text-align: center;
+    align-items: center;
+}
+
+.contato-passeios h3 {
+    margin-bottom: 10px;
+}
+
+.botao-passeios2 {
+    background-color: #dfee0c;
+    padding: 10px;
+    border-radius: 5px;
+    color: #000000;
+    text-decoration: none;
+}
+
+/* FORMULARIO */
+
+.formulario {
+    display: grid;
+    grid-template-columns: 60px 200px 2fr;
+    align-items: center;
+    gap: 10px;
+    background-color: #25282c;
+    color: white;
+    padding: 15px 1%;
+}
+
+.formulario-info img {
+    width: 50px;
+    height: 50px;
+}
+
+.formulario-texto h2 {
+    color: #ffffff;
+    font-size: 18px;
+    margin: 0 0 5px;
+}
+
+.formulario-texto p {
+    color: #ffffff;
+    font-size: 12px;
+    margin: 0;
+}
+
+.contato-pagina-inicial input {
+    width: 100%;
+    min-width: 0;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.contato-pagina-inicial button {
+    background-color: #ffc107;
+    color: black;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 5px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+fieldset {
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* PAGINA PASSEIO */
+
+.conteudo-passeios {
+    max-width: 840px;
+    margin: 0 auto;
+}
+
+.secao-passeios-detalhes {
+    margin: 0;
+
+}
+
+/* 1. Seção dos passeios detalhados (zigue-zague com Grid) */
+.secao-passeios-detalhes h1 {
+    margin: 0 0 36px;
+    font-size: 2rem;
+    text-align: center;
+    color: var(--cor-primaria-escura);
+}
+
+.passeio-item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: 32px;
+    align-items: center;
+    margin-bottom: 35px;
+    padding: 15px;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+.passeio-item:last-of-type {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 15px;
+}
+
+.passeio-item img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Alterna imagem para a direita no card do meio */
+.passeio-item--invertido img {
+    order: 2;
+}
+
+.passeio-item--invertido .passeio-info {
+    order: 1;
+}
+
+.passeio-info h2 {
+    margin: 0 0 12px;
+    font-size: 1.45rem;
+    color: var(--cor-primaria);
+}
+
+.passeio-meta {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 14px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+    font-size: 0.95rem;
+    color: var(--cor-texto-suave);
+}
+
+.passeio-info p {
+    margin: 0 0 12px;
+}
+
+.passeio-inclusos {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.passeio-inclusos li {
+    margin-bottom: 6px;
+}
+
+/* 2. Tabela de passeios e preços */
+.secao-tabela-passeios {
+    margin-top: 24px;
+}
+
+.secao-tabela-passeios h2 {
+    margin: 0 0 20px;
+    font-size: 1.65rem;
+    color: var(--cor-primaria-escura);
+}
+
+.tabela-responsiva {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 8px;
+    border: 1px solid var(--cor-borda);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+    background-color: var(--cor-fundo);
+}
+
+thead {
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+}
+
+th,
+td {
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--cor-superficie);
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* 3. Chamada para ação (Fale Conosco) */
+.secao-cta-contato {
+    margin-top: 24px;
+    padding: 40px 28px;
+    background-color: var(--cor-destaque);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.secao-cta-contato h2 {
+    margin: 0 0 10px;
+    font-size: 1.75rem;
+    color: #111111;
+}
+
+.secao-cta-contato p {
+    margin: 0 auto 24px;
+    max-width: 560px;
+    color: #1f2933;
+}
+
+.btn-cta-contato {
+    display: inline-block;
+    padding: 13px 24px;
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-cta-contato:hover {
+    color: #fff;
+    background-color: #030000;
 }
